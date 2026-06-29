@@ -1,0 +1,10 @@
+{
+  "ffmpeg_path": "",
+  "ffprobe_path": "",
+  "default_resolution": "1080x1920",
+  "default_fps": 30,
+  "default_quality": "High",
+  "gpu_acceleration": false,
+  "export_dir": "./output",
+  "temp_dir": "./temp"
+}

@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Project-specific ignored folders
+temp/
+output/
+ffmpeg/
+*.wav
+*.mp4
+*.avi
+*.log

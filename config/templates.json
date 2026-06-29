@@ -1,0 +1,34 @@
+{
+  "template1.png": {
+    "name": "Classic Meme Box",
+    "x": 90,
+    "y": 360,
+    "width": 900,
+    "height": 1200,
+    "mode": "fill"
+  },
+  "meme1.png": {
+    "name": "Top Video Split",
+    "x": 0,
+    "y": 0,
+    "width": 1080,
+    "height": 960,
+    "mode": "fit"
+  },
+  "custom.png": {
+    "name": "Full vertical overlay",
+    "x": 0,
+    "y": 0,
+    "width": 1080,
+    "height": 1920,
+    "mode": "stretch"
+  },
+  "bg-1.png": {
+    "name": "Nobody is Perfect Split",
+    "x": 380,
+    "y": 200,
+    "width": 685,
+    "height": 1218,
+    "mode": "fill"
+  }
+}
