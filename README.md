@@ -78,7 +78,7 @@ Zyra Tik Tok/
 
 ### 1️⃣ Clone and Prepare Directory
 ```bash
-git clone https://github.com/your-username/zyra-tik-tok.git
+git clone https://github.com/ItzRealRxa/Zyra-Tik-Tok.git
 cd "Zyra Tik Tok"
 ```
 
